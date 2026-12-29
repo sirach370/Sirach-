@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="description" content="Sirach Praise — aspiring software engineer building thoughtful web tools and interactive experiences.">
+  <title>Sirach Praise — Student &amp; Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <button class="wordmark" type="button" data-view-target="home" aria-label="Go to Homepage">SP<span>.</span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-button" type="button" data-view-target="home" aria-current="page">
+        <span class="nav-label">• Homepage</span><span class="nav-label-hover" aria-hidden="true">• Homepage</span>
+      </button>
+      <button class="nav-button" type="button" data-view-target="project">
+        <span class="nav-label">• Project</span><span class="nav-label-hover" aria-hidden="true">• Project</span>
+      </button>
+      <button class="nav-button" type="button" data-view-target="hobby">
+        <span class="nav-label">• Hobby</span><span class="nav-label-hover" aria-hidden="true">• Hobby</span>
+      </button>
+      <button class="nav-button" type="button" data-view-target="contact">
+        <span class="nav-label">• Contact</span><span class="nav-label-hover" aria-hidden="true">• Contact</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="view is-active" id="view-home" data-view="home" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Aspiring Software Engineer</p>
+          <h1 id="home-title"><span>I'm Sirach</span><span>Praise.</span></h1>
+          <div class="hero-meta" aria-label="About Sirach">
+            <span>Python • Java • C# • C++ • Apps &amp; Desktop • Cybersecurity</span>
+          </div>
+          <p class="hero-note">I’m an aspiring software engineer studying Python, Java, C#, and C++ to build not only websites, but also apps and desktop applications. I plan to study cybersecurity to understand how to keep software safe and resilient. I’m learning how algorithms, object-oriented programming, and clean UI design come together to solve real problems and turn ideas into fast, interactive tools.</p>
+        </div>
+        <div class="hero-art" aria-label="Python code visual">
+          <div class="python-emblem" id="python-emblem">
+            <img src="assets/images/python-code.svg" alt="Close-up green Python programming code">
+            <span class="python-badge-label">Python • Java • C# • C++</span>
+          </div>
+          <span class="art-label">Python • Java • C# • C++</span>
+        </div>
+        <div class="scroll-cue" aria-hidden="true">Scroll to explore</div>
+      </div>
+
+      <div class="marquee" aria-label="The only way to do great work is to love what you do.">
+        <div class="marquee-track">
+          <div class="marquee-group" aria-hidden="true"><span>“The only way to do great work is to love what you do.”</span><b>✳</b><span>Stay curious. Keep making.</span><b>✳</b></div>
+          <div class="marquee-group" aria-hidden="true"><span>“The only way to do great work is to love what you do.”</span><b>✳</b><span>Stay curious. Keep making.</span><b>✳</b></div>
+        </div>
+      </div>
+
+      <section class="section-pad" aria-labelledby="story-title">
+        <div class="intro-grid">
+          <h2 class="intro-heading" id="story-title">I fail.<br>I learn.<br>I keep going.</h2>
+          <p class="intro-copy reveal-copy">I’m driven by curiosity and problem-solving. <span class="soft">I explore Python, Java, C#, C++, and web development—learning to build websites, apps, and desktop applications by turning questions into clean, useful code.</span> As I grow as a developer, I’m also planning to study cybersecurity to build software that is both powerful and secure. Every bug teaches me something — and every idea becomes a chance to build a real interactive tool like StudentHub.</p>
+        </div>
+        <div class="timeline" aria-label="My journey">
+          <article class="timeline-item">
+            <span class="timeline-date">RIGHT NOW</span>
+            <div><h3>Coding &amp; Building</h3><p>Learning the fundamentals and building web apps along the way.</p></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">FUTURE GOAL</span>
+            <div><h3>Software Engineering</h3><p>Keep learning, solve meaningful problems, and turn ideas into useful software.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-pad" aria-labelledby="explore-title">
+        <div class="section-heading">
+          <h2 id="explore-title">Explore<br>more<span class="accent">.</span></h2>
+          <p>Click a card to see what I’m working on and what I love doing.</p>
+        </div>
+        <div class="quick-grid">
+          <button class="tilt-card" type="button" data-tone="orange" data-view-target="project">
+            <span class="card-index">01 / BUILDING</span><span class="card-orbit" aria-hidden="true"></span>
+            <span class="card-bottom"><h3>Things I’m making</h3><span class="tap-link">Tap to view</span></span>
+          </button>
+          <button class="tilt-card" type="button" data-tone="blue" data-view-target="hobby">
+            <span class="card-index">02 / OFF SCREEN</span><span class="card-orbit" aria-hidden="true"></span>
+            <span class="card-bottom"><h3>What I do for fun</h3><span class="tap-link">Tap to view</span></span>
+          </button>
+          <button class="tilt-card" type="button" data-tone="dark" data-view-target="contact">
+            <span class="card-index">03 / SAY HELLO</span><span class="card-orbit" aria-hidden="true"></span>
+            <span class="card-bottom"><h3>Let’s talk</h3><span class="tap-link">Tap to view</span></span>
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <section class="view" id="view-project" data-view="project" aria-labelledby="project-title">
+      <div class="page-intro">
+        <div><p class="eyebrow">Little ideas, becoming real</p><h1 id="project-title">Stuff I’m<br><em>building.</em></h1></div>
+        <p>Projects are a way to learn by doing. Here’s one I’m working on — more soon.</p>
+      </div>
+      <article class="featured-project">
+        <div class="featured-copy">
+          <p class="eyebrow">Featured project / 01</p>
+          <h2><a href="https://sites.google.com/view/studenthub-planner/studenthub-planner" target="_blank" rel="noopener noreferrer">StudentHub</a></h2>
+          <p class="featured-subtitle">All-in-One Student Planner Web App</p>
+          <p class="featured-description">A complete study workspace with a Dashboard, 3-Pane Notes Studio, 7-Day Class Schedule, Calendar, Kanban Homework Board, Global Search, and Multi-Language Support.</p>
+          <div class="tag-list" aria-label="Technology stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span>
+          </div>
+          <a class="featured-live" href="https://sites.google.com/view/studenthub-planner/studenthub-planner" target="_blank" rel="noopener noreferrer">Visit Live Website <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="studenthub-gallery">
+          <div class="gallery-tabs" id="gallery-tabs" role="tablist" aria-label="StudentHub screenshots"></div>
+          <button class="gallery-stage" type="button" id="gallery-stage" aria-label="Open screenshot in lightbox">
+            <img id="gallery-main" src="assets/images/studenthub-login.png" alt="StudentHub Login screen">
+          </button>
+          <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="StudentHub screenshot thumbnails"></div>
+        </div>
+      </article>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="StudentHub screenshot preview">
+        <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close preview">×</button>
+        <div class="lightbox-inner"><img id="lightbox-image" src="assets/images/studenthub-login.png" alt="Expanded StudentHub screenshot"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-hobby" data-view="hobby" aria-labelledby="hobby-title">
+      <div class="page-intro">
+        <div><p class="eyebrow">A few favorite things</p><h1 id="hobby-title">Off the<br><em>screen.</em></h1></div>
+        <p>Curiosity doesn’t stop when I close my laptop. Tap or hover a card to explore.</p>
+      </div>
+      <div class="hobby-grid">
+        <button class="tilt-card hobby-card" type="button" data-tone="lime" aria-expanded="false">
+          <span class="card-index">01 / MAKE</span><span class="hobby-symbol" aria-hidden="true">&lt;/&gt;</span>
+          <span class="card-bottom"><h3>Programming</h3><p class="hobby-detail">Building websites and web apps, solving coding challenges, and learning how things work.</p><span class="tap-link">Tap to explore</span></span>
+        </button>
+        <button class="tilt-card hobby-card" type="button" data-tone="orange" aria-expanded="false">
+          <span class="card-index">02 / PLAY</span><span class="hobby-symbol" aria-hidden="true">⚽</span>
+          <span class="card-bottom"><h3>Soccer</h3><p class="hobby-detail">Getting out on the field, working as a team, and staying active.</p><span class="tap-link">Tap to explore</span></span>
+        </button>
+        <button class="tilt-card hobby-card" type="button" data-tone="blue" aria-expanded="false">
+          <span class="card-index">03 / DISCOVER</span><span class="hobby-symbol" aria-hidden="true">∞</span>
+          <span class="card-bottom"><h3>History</h3><p class="hobby-detail">Exploring past civilizations and world events — and how history shapes the future.</p><span class="tap-link">Tap to explore</span></span>
+        </button>
+        <button class="tilt-card hobby-card" type="button" data-tone="dark" aria-expanded="false">
+          <span class="card-index">04 / RECHARGE</span><span class="hobby-symbol" aria-hidden="true">zZ</span>
+          <span class="card-bottom"><h3>Sleeping</h3><p class="hobby-detail">Recharging my brain after school and those late coding sessions.</p><span class="tap-link">Tap to explore</span></span>
+        </button>
+        <button class="tilt-card hobby-card" type="button" data-tone="lime" aria-expanded="false">
+          <span class="card-index">05 / STRATEGIZE</span><span class="hobby-symbol" aria-hidden="true">♞</span>
+          <span class="card-bottom"><h3>Chess</h3><p class="hobby-detail">Thinking ahead, spotting patterns, and improving strategy one move at a time.</p><span class="tap-link">Tap to explore</span></span>
+        </button>
+        <button class="tilt-card hobby-card" type="button" data-tone="orange" aria-expanded="false">
+          <span class="card-index">06 / EXPLORE</span><span class="hobby-symbol" aria-hidden="true">▶</span>
+          <span class="card-bottom"><h3>Watching Videos</h3><p class="hobby-detail">Discovering new ideas, learning from creators, and exploring tech and history through video.</p><span class="tap-link">Tap to explore</span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="view" id="view-contact" data-view="contact" aria-labelledby="contact-title">
+      <div class="contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">Have a question or an idea?</p>
+          <h1 id="contact-title">Wanna talk<br>with <em>me?</em></h1>
+          <p>Always happy to connect — send a quick hello, share an idea, or just say what’s up.</p>
+          <div class="contact-links">
+            <a class="contact-link-card" href="https://www.instagram.com/sirach_praise" target="_blank" rel="noopener noreferrer"><span>Instagram</span><span class="card-arrow" aria-hidden="true">↗</span></a>
+            <a class="contact-link-card email-card" href="mailto:sirachpraise55@gmail.com">
+              <span class="email-card-label">Email me</span>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+              <span class="email-card-details">
+                <span class="email-address">sirachpraise55@gmail.com</span>
+                <button class="copy-button" type="button" id="copy-email">Copy</button>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span><strong>Sirach Praise</strong> · Made with curiosity</span>
+    <span>Student · Builder · Future engineer</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
